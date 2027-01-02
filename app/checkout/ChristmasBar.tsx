@@ -56,7 +56,7 @@ export function ChristmasBar() {
         </span>
       )}
       <img className="xmas-art xmas-snowman" src={asset('/xmas/snowman.svg')} alt="" width={803} height={965} decoding="async" />
-      <p className="xmas-kicker">LIMITED-TIME CHRISTMAS OFFER</p>
+      <p className="xmas-kicker">LIMITED-TIME NEW-YEAR OFFER</p>
       <p className="xmas-title">
         <span className="xmas-sr">{TITLE}</span>
         <span aria-hidden>
